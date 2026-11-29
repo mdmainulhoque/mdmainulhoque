@@ -10,6 +10,8 @@
 
 🏆 WICE Honorable Mention Recipient
 
+National robotics Championship 2026 perticipant( CRBN rover project)
+
 ---
 
 ## 🚀 About Me
